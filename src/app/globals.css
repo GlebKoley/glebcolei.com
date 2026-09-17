@@ -295,6 +295,22 @@ body.burger-menu-open {
       animation: float 5s ease-in-out infinite;
    }
 
+   @keyframes dotRise {
+      0%,
+      100% {
+         transform: translateY(0);
+         opacity: 0.4;
+      }
+      50% {
+         transform: translateY(-7px);
+         opacity: 1;
+      }
+   }
+
+   .animate-dot-rise {
+      animation: dotRise 1.4s ease-in-out infinite;
+   }
+
    .react-icon {
       @apply h-full w-full;
       animation:

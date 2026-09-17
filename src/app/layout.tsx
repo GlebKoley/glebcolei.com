@@ -6,6 +6,7 @@ import { Metadata, Viewport } from 'next';
 import { Raleway } from 'next/font/google';
 
 import Header from '@/lib/components/Layout/Header';
+import { isMaintenanceMode } from '@/lib/utils/isMaintenanceMode';
 
 import { createClient } from '../../prismic/prismicio';
 
@@ -34,16 +35,14 @@ export const viewport: Viewport = {
 };
 
 const RootLayout = async ({ children }: { children: ReactNode }) => {
-   const client = createClient();
-
-   const layoutData = await client.getSingle('layout');
+   const layoutData = isMaintenanceMode ? null : await createClient().getSingle('layout');
 
    return (
-      <html lang="ru" className="h-full">
+      <html className="h-full" lang={isMaintenanceMode ? 'en' : 'ru'}>
          <body className={`${RalewayFont.variable} h-full overflow-x-hidden antialiased`}>
-            <Header links={layoutData.data.button_link} />
+            {layoutData && <Header links={layoutData.data.button_link} />}
             {children}
-            <Analytics />
+            {!isMaintenanceMode && <Analytics />}
          </body>
       </html>
    );

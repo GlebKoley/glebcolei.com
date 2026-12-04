@@ -1,5 +1,4 @@
 <div align="center">
-  <h1>🌐 glebcolei.com — Личный сайт-портфолио</h1>
   <p>Мой персональный сайт, где я делюсь опытом, проектами, навыками и информацией о себе.</p>
 
   <a href="https://glebcolei.com"><b>➡ https://glebcolei.com</b></a>

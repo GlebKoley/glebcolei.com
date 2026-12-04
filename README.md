@@ -1,8 +1,6 @@
 <div align="center">
   <p>Мой персональный сайт, где я делюсь опытом, проектами, навыками и информацией о себе.</p>
-
-  <a href="https://glebcolei.com"><b>➡ https://glebcolei.com</b></a>
-
+  
   <!-- Badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&borderRadius=20"/>
